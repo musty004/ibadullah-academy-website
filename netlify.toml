@@ -13,7 +13,7 @@
 # Short links for social media bios and flyers
 [[redirects]]
   from = "/whatsapp"
-  to = "https://wa.me/2347018468609"
+  to = "https://wa.me/2348153347894"
   status = 302
 
 [[redirects]]
@@ -28,3 +28,17 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Keep the internal notes off the public site
+
+[[redirects]]
+  from = "/HANDOVER.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
